@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    width: 1440px;
+    display: block;
+    margin: 0 auto;
+    font-family: 'Spectral';
+    background-color: rgb(254, 253, 241);
+}
+.section-1 {
+margin-left: 180px;
+margin-top: 74px;
+font-size: 15px;
+display: flex;
+justify-content: space-between;
+}
+.section-2 {
+    font-size: 33px;
+    font-weight: 800px;
+    text-align: center;
+}
